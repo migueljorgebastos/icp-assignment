@@ -1,0 +1,3 @@
+pytest==8.*
+moto[boto3]==5.*
+boto3==1.34.*
